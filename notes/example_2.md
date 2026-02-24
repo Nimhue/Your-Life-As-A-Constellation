@@ -1,0 +1,1 @@
+I love my friends even though we are apart.
