@@ -1,0 +1,1 @@
+Today I felt sad so I went for a walk.
